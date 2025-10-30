@@ -1,0 +1,9 @@
+services:
+  backend:
+    build: .
+    container_name: api_celulares
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./data:/app/data
+    restart: always
